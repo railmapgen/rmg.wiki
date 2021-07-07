@@ -20,13 +20,13 @@
 
 -   Shanghai Metro's 2020 new style (#68).
 
-## 3.8.20 (8 Nov 2021)
+## 3.8.20 (8 Nov 2020)
 
 ### New Features
 
 -   New templates are available: Shanghai Metro Line 2, Shanghai Metro Line 5 and Shanghai Metro Line 16.
 
-## 3.8.18 (25 Oct 2021)
+## 3.8.18 (25 Oct 2020)
 
 ### New Features
 
