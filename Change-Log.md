@@ -1,3 +1,10 @@
+## 3.9.0 (08 Jul 2021)
+
+### New Features
+
+- Start to use Redux for global state management
+- Migrate CanvasContext to Redux store
+
 ## 3.8.35 (05 Jul 2021)
 
 ### Resolved Issues
