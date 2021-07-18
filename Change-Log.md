@@ -1,3 +1,20 @@
+## 3.9.3 (14 Jul 2021)
+
+### New Features
+
+- Listen to canvas config changes and save to Redux store and React.Context at the same time (#97)
+- Rewrite some types with TypeScript 4.1 features 
+
+## 3.9.2 (14 Jul 2021)
+
+(#86)
+
+## 3.9.1 (10 Jul 2021)
+
+### Resolved Issues
+
+- Set default value scaling of canvases if it's not found in localStorage (#101)
+
 ## 3.9.0 (08 Jul 2021)
 
 ### New Features
