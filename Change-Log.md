@@ -1,3 +1,9 @@
+## 3.9.5 (19 Jul 2021)
+
+### New Features
+
+- #82
+
 ## 3.9.3 (14 Jul 2021)
 
 ### New Features
