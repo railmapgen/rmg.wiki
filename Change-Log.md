@@ -1,3 +1,5 @@
+## 
+
 ## 3.9.6 (21 Jul 2021)
 
 ### New Features
@@ -9,7 +11,7 @@
 
 ### New Features
 
-- #82
+- Proud to bring you the indoor canvas of Shanghai Metro ([#82](https://github.com/wongchito/RailMapGenerator/issues/82))
 
 ## 3.9.3 (14 Jul 2021)
 
@@ -20,7 +22,7 @@
 
 ## 3.9.2 (14 Jul 2021)
 
-(#86)
+- Support blackslash in Shanghai style ([#86](https://github.com/wongchito/RailMapGenerator/issues/86))
 
 ## 3.9.1 (10 Jul 2021)
 
