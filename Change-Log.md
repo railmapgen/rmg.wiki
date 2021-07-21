@@ -1,3 +1,10 @@
+## 3.9.6 (21 Jul 2021)
+
+### New Features
+
+- Listen to param changes (except stations) and save to Redux store and React.Context at the same time (#97)
+- Auto save param to localStorage
+
 ## 3.9.5 (19 Jul 2021)
 
 ### New Features
