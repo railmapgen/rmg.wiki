@@ -1,4 +1,8 @@
-## 
+## 3.9.7 (01 Aug 2021)
+
+### New Features
+
+- Add Redux actions for station changes (now aligned with React.Context's reducer) (#97)
 
 ## 3.9.6 (21 Jul 2021)
 
