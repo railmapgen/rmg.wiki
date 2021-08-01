@@ -21,7 +21,7 @@
 
 ### New Features
 
-- Listen to canvas config changes and save to Redux store and React.Context at the same time (#97)
+- Listen to canvas config changes and save to Redux store and React.Context at the same time ([#97](https://github.com/wongchito/RailMapGenerator/issues/97))
 - Rewrite some types with TypeScript 4.1 features 
 
 ## 3.9.2 (14 Jul 2021)
