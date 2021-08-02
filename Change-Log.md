@@ -1,3 +1,19 @@
+## 3.9.9 (02 Aug 2021)
+
+### Resolved Issues
+
+- Fix error when updating name or colour of interchange ([#113](https://github.com/wongchito/RailMapGenerator/issues/113))
+
+## 3.9.8 (02 Aug 2021)
+
+### New Features
+
+- Add Huangpu Tram Line 1 colour for Guangzhou ([#112](https://github.com/wongchito/RailMapGenerator/issues/112))
+
+### Resolved Issues
+
+- Change Line 18 and 22 colours for Guangzhou and Line 2 and 3 colours for Foshan ([#112](https://github.com/wongchito/RailMapGenerator/issues/112))
+
 ## 3.9.7 (01 Aug 2021)
 
 ### New Features
