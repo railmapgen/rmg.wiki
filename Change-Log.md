@@ -1,3 +1,11 @@
+## 3.9.11 (18 Aug 2021)
+
+### New Features
+
+- Add templates for Beijing Subway (Line 1, 2, 4, 5, Batong Line and Capital Airport Express) ([#118](https://github.com/wongchito/RailMapGenerator/issues/118))
+
+## 3.9.10 (15 Aug 2021)
+
 ## 3.9.9 (02 Aug 2021)
 
 ### Resolved Issues
