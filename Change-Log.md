@@ -1,3 +1,9 @@
+## 3.9.12 (18 Aug 2021)
+
+### New Features
+
+- Use Redux's states for Guangzhou Metro and MTR's SVG components.
+
 ## 3.9.11 (18 Aug 2021)
 
 ### New Features
