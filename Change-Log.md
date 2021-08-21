@@ -1,3 +1,11 @@
+## 3.9.14 (21 Aug 2021)
+
+### New Features
+
+- Support out-of-system interchange and corresponding OSI name for Shanghai style (TOGGLED OFF) ([#114](https://github.com/wongchito/RailMapGenerator/issues/114))
+
+## 3.9.13 (19 Aug 2021)
+
 ## 3.9.12 (18 Aug 2021)
 
 ### New Features
