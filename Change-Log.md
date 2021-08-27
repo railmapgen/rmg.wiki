@@ -1,10 +1,20 @@
+## 3.9.16 (26 Aug 2021)
+
+### New Features
+
+- Remove unsupported Beijing Subway template ([#123](https://github.com/wongchito/RailMapGenerator/issues/123))
+
 ## 3.9.15 (21 Aug 2021)
 
 ### New Features
 
-- Support out-of-system interchange and corresponding OSI name for Shanghai style (TOGGLED OFF) ([#114](https://github.com/wongchito/RailMapGenerator/issues/114))
+- Support out-of-system interchange and corresponding OSI name for Shanghai Metro (TOGGLED OFF) ([#114](https://github.com/wongchito/RailMapGenerator/issues/114))
 
 ## 3.9.13 (19 Aug 2021)
+
+### New Features
+
+- Fix the english station name of Shanghai Metro indoor canvas ([#117](https://github.com/wongchito/RailMapGenerator/issues/117))
 
 ## 3.9.12 (18 Aug 2021)
 
@@ -19,6 +29,10 @@
 - Add templates for Beijing Subway (Line 1, 2, 4, 5, Batong Line and Capital Airport Express) ([#118](https://github.com/wongchito/RailMapGenerator/issues/118))
 
 ## 3.9.10 (15 Aug 2021)
+
+### New Features
+
+- Fix several display issues of Shanghai Metro indoor canvas ([#106](https://github.com/wongchito/RailMapGenerator/issues/106), [#110](https://github.com/wongchito/RailMapGenerator/issues/110))
 
 ## 3.9.9 (02 Aug 2021)
 
