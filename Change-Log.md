@@ -1,3 +1,9 @@
+## 3.9.17 (01 Sep 2021)
+
+### New Features
+
+- Use Redux's states for Shanghai Metro's SVG components.
+
 ## 3.9.16 (26 Aug 2021)
 
 ### New Features
