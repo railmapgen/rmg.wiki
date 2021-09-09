@@ -1,3 +1,7 @@
+# Release Procedure
+
+## Build and Release on UAT and PRD
+
 1. push something to the master
 2. build the project by manually triggering the `build 2` job in the Github actions
 3. find the latest version at https://github.com/wongchito/uat-rail-map-generator, or in the action log
@@ -14,6 +18,6 @@
 
 ## Release Electron package in Github
 
-1. (Optional, done by `release` CI job) Commit something and tag it with `rmg-` like `git commit -m "sth" && git tag rmg-3.9.20 && git push && git push --tags`.
+1. (Optional, done by the `release` CI job) Commit something and tag it with `rmg-` like `git commit -m "sth" && git tag rmg-3.9.20 && git push && git push --tags`.
 2. Wait for the `Build Electron` job to complete.
 3. Check the Release page https://github.com/wongchito/RailMapGenerator/releases where the `github-actions` has drafted a version with all the packages for you.
