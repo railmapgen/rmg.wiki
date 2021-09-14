@@ -1,12 +1,42 @@
+## 3.9.23 (12 Sep 2021)
+
+### New Features
+
+- Release the first Electron package. ([RMG-3.9.23 Release](https://github.com/wongchito/RailMapGenerator/releases/tag/rmg-3.9.23))
+
+## 3.9.22 (12 Sep 2021)
+
+### Resolved Issues
+
+- Fix canvas width input element is not updating issue. ([#131](https://github.com/wongchito/RailMapGenerator/issues/131))
+
+## 3.9.21 (09 Sep 2021)
+
+### New Features
+
+- Electron application for offline use. ([#87](https://github.com/wongchito/RailMapGenerator/issues/87))
+
+## 3.9.19 (02 Sep 2021)
+
+### New Features
+
+- Remove useReducer's dispatch from Context. ([#97](https://github.com/wongchito/RailMapGenerator/issues/97))
+
+## 3.9.18 (02 Sep 2021)
+
+### New Features
+
+- Remove param from Context. ([#97](https://github.com/wongchito/RailMapGenerator/issues/97))
+
 ## 3.9.17 (01 Sep 2021)
 
 ### New Features
 
-- Use Redux's states for Shanghai Metro's SVG components.
+- Use Redux's states for Shanghai Metro's SVG components. ([#97](https://github.com/wongchito/RailMapGenerator/issues/97))
 
 ## 3.9.16 (26 Aug 2021)
 
-### New Features
+### Resolved Issues
 
 - Remove unsupported Beijing Subway template ([#123](https://github.com/wongchito/RailMapGenerator/issues/123))
 
@@ -18,7 +48,7 @@
 
 ## 3.9.13 (19 Aug 2021)
 
-### New Features
+### Resolved Issues
 
 - Fix the english station name of Shanghai Metro indoor canvas ([#117](https://github.com/wongchito/RailMapGenerator/issues/117))
 
@@ -36,7 +66,7 @@
 
 ## 3.9.10 (15 Aug 2021)
 
-### New Features
+### Resolved Issues
 
 - Fix several display issues of Shanghai Metro indoor canvas ([#106](https://github.com/wongchito/RailMapGenerator/issues/106), [#110](https://github.com/wongchito/RailMapGenerator/issues/110))
 
