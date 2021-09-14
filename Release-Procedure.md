@@ -12,7 +12,7 @@
 
 1. Set environment variable `$Env:PUBLIC_URL="./"`.
 2. Build the latest via `npm run build`.
-3. Build Electron package `.\\node_modules\\.bin\\electron-builder -c.extraMetadata.main=build/electron.js`.
+3. Build Electron package `npm run electron-package-win`.
 
 # Release Electron package in Github
 
