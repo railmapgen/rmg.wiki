@@ -1,3 +1,10 @@
+## 3.9.25 (21 Sep 2021)
+
+### New Features
+
+- Use Redux store for pre-calculated values (branches, routes, tpo). ([#97](https://github.com/wongchito/RailMapGenerator/issues/97))
+- Remove React Context entirely from RMG.
+
 ## 3.9.23 (12 Sep 2021)
 
 ### New Features
