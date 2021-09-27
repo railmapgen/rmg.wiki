@@ -1,3 +1,16 @@
+## 3.9.31 (27 Sep 2021)
+
+### New Features
+
+- 北京地铁“一八贯通”与新增7号线的更新. ([#140](https://github.com/wongchito/RailMapGenerator/issues/140))
+
+## 3.9.28 (23 Sep 2021)
+
+### New Features
+
+- Update doc. ([#134](https://github.com/wongchito/RailMapGenerator/issues/134))
+- Incomplete render of text station in destination panel of Shanghai Metro. ([#137](https://github.com/wongchito/RailMapGenerator/issues/137))
+
 ## 3.9.25 (21 Sep 2021)
 
 ### New Features
