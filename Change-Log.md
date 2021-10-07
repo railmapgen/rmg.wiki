@@ -1,3 +1,10 @@
+## 3.9.32 (7 Oct 2021)
+
+### New Features
+
+- Dealing unknown info_panel_type of Shanghai Metro. ([#141](https://github.com/wongchito/RailMapGenerator/issues/141))
+- Add Shanghai Metro templates 9, 10, 12, 13, 15 and 17. ([#59](https://github.com/wongchito/RailMapGenerator/issues/59)) ([#70](https://github.com/wongchito/RailMapGenerator/issues/70)) ([#71](https://github.com/wongchito/RailMapGenerator/issues/71))
+
 ## 3.9.31 (27 Sep 2021)
 
 ### New Features
