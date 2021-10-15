@@ -20,7 +20,13 @@ Baku, a city in Azerbaijan.
     Baku = 'baku',
     ```
 
-2. Country code, city names in several languages:
+2. Language code, if applicable:
+
+    ```
+    Azerbaijani = 'az',
+    ```
+
+3. Country code, city names in several languages:
 
     ```
     {
@@ -36,7 +42,9 @@ Baku, a city in Azerbaijan.
 
     > The name `Baku` after `CityCode` is exactly what you entered in `1. City name`.
 
-3. Color and foreground color for each line:
+    > The `az` in `name` is exactly what you entered in `2. Language code`.
+
+4. Color and foreground color for each line:
 
     ```
     {
@@ -54,7 +62,7 @@ Baku, a city in Azerbaijan.
 
     > Add `fg: MonoColour.black,` if the foreground color need to be black and delete this line if it should be white.
 
-4. The country icon
+5. The country icon
 
     Search `Azerbaijan` in `OpenMoji` like this https://openmoji.org/library/#search=Azerbaijan and enter the svg format url.
 
