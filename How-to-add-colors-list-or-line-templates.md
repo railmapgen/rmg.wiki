@@ -52,7 +52,7 @@ Baku, a city in Azerbaijan.
     },
     ```
 
-    > Add `fg: MonoColour.black,` if the foreground color need to be black and delte this line if it should be white.
+    > Add `fg: MonoColour.black,` if the foreground color need to be black and delete this line if it should be white.
 
 4. The country icon
 
