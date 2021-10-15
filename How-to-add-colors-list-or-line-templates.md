@@ -26,7 +26,7 @@ Baku, a city in Azerbaijan.
     Azerbaijani = 'az',
     ```
 
-3. Country code, city names in several languages:
+3. Country code and city names in several languages:
 
     ```
     {
