@@ -10,7 +10,7 @@ Update the project with colors list and line templates used in rail transit of o
 6. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is offically spelled in language other than English, Chinese Simplified and Chinese Traditional.
 7. The country icon in svg format from [OpenMoji](https://openmoji.org/). (Optional if there is already other cities from this country in this project)
 
-Example:
+### Example:
 
 Baku, a city in Azerbaijan.
 
