@@ -35,7 +35,8 @@ Baku, a city in Azerbaijan.
         name: {
             en: 'Baku',
             az: 'Bakı',
-            zh: '巴库',
+            'zh-Hans': '巴库',
+            'zh-Hant': '巴庫',
         },
     },
     ```
