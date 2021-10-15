@@ -1,7 +1,5 @@
 Update the project with colors list and line templates used in rail transit of other cities TODAY !!! 🎉
 
-To begin with, these following information is needed.
-
 ## Color
 
 1. City name in English.
