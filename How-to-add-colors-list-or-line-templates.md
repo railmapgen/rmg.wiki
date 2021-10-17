@@ -9,7 +9,7 @@ Update the project with colors lists and line templates used in rail transit of 
 5. Corresponding rgb foreground colors in HEX format.
 6. The [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1) the city located in.
 7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is offically spelled in a language other than English, Chinese Simplified and Chinese Traditional.
-8. The country icon in svg format from [OpenMoji](https://openmoji.org/). (Optional if there is already other cities from this country in this project)
+8. The country icon in svg format from [OpenMoji](https://openmoji.org/). (Optional if there are already other cities from this country in this project.)
 
 ### Example
 
@@ -22,7 +22,7 @@ Baku, a city in Azerbaijan.
     Offical website http://www.metro.gov.az/en/
     ```
 
-    > As precise as it could be😄
+    > As precise as it could be. 😄
 
 2. City name:
 
@@ -76,6 +76,8 @@ Baku, a city in Azerbaijan.
     > The `az` in `name` is exactly what you entered in `3. English name of the language and its language code`.
 
 6. The country icon
+
+    Optional if there are already other cities from this country in this project.
 
     Search `Azerbaijan` in `OpenMoji` like this https://openmoji.org/library/#search=Azerbaijan and paste the svg format url.
 
