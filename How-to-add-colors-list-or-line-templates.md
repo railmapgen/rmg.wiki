@@ -1,4 +1,4 @@
-Update the project with colors list and line templates used in rail transit of other cities TODAY !!! 🎉
+Update the project with colors lists and line templates used in rail transit of other cities TODAY !!! 🎉
 
 ## Colors
 
@@ -8,7 +8,7 @@ Update the project with colors list and line templates used in rail transit of o
 4. Corresponding rgb line colors in HEX format.
 5. Corresponding rgb foreground colors in HEX format.
 6. The [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1) the city located in.
-7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is offically spelled in language other than English, Chinese Simplified and Chinese Traditional.
+7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is offically spelled in a language other than English, Chinese Simplified and Chinese Traditional.
 8. The country icon in svg format from [OpenMoji](https://openmoji.org/). (Optional if there is already other cities from this country in this project)
 
 ### Example
@@ -30,7 +30,7 @@ Baku, a city in Azerbaijan.
     Baku = 'baku',
     ```
 
-3. Language code, if applicable:
+3. English name of the language and its language code, if applicable:
 
     ```
     Azerbaijani = 'az',
@@ -53,7 +53,7 @@ Baku, a city in Azerbaijan.
 
     > The name `Baku` after `CityCode` is exactly what you entered in `1. City name`.
 
-    > The `az` in `name` is exactly what you entered in `2. Language code`.
+    > The `az` in `name` is exactly what you entered in `3. English name of the language and its language code`.
 
 5. Color and foreground color for each line:
 
@@ -61,21 +61,23 @@ Baku, a city in Azerbaijan.
     {
         id: 'red',
         name: {
-            [LanguageCode.English]: 'Red Line',
-            [LanguageCode.Azerbaijani]: 'Qırmızı xətt',
-            [LanguageCode.ChineseSimp]: '红线',
-            [LanguageCode.ChineseTrad]: '紅線',
+            en: 'Red Line',
+            az: 'Qırmızı xətt',
+            'zh-Hans': '红线',
+            'zh-Hant': '紅線',
         },
         colour: '#EE1D23',
         fg: MonoColour.black,
     },
     ```
 
-    > Add `fg: MonoColour.black,` if the foreground color need to be black and delete this line if it should be white.
+    > Add `fg: MonoColour.black,` if the foreground color needs to be black and delete this line if it should be white.
+
+    > The `az` in `name` is exactly what you entered in `3. English name of the language and its language code`.
 
 6. The country icon
 
-    Search `Azerbaijan` in `OpenMoji` like this https://openmoji.org/library/#search=Azerbaijan and enter the svg format url.
+    Search `Azerbaijan` in `OpenMoji` like this https://openmoji.org/library/#search=Azerbaijan and paste the svg format url.
 
     ```
     https://openmoji.org/data/color/svg/1F1E6-1F1FF.svg
