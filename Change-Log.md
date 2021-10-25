@@ -1,3 +1,29 @@
+## 3.9.38 (25 Oct 2021)
+
+### New Features
+
+- Having our beloved community contributors in README.md and info panel. ([#153](https://github.com/wongchito/RailMapGenerator/issues/153))
+
+## 3.9.37 (24 Oct 2021)
+
+### New Features
+
+- Icon of special facilities in Shanghai Metro style. ([#39](https://github.com/wongchito/RailMapGenerator/issues/39))
+- Save rmg style in param. ([#63](https://github.com/wongchito/RailMapGenerator/issues/63))
+
+## 3.9.35 (17 Oct 2021)
+
+### New Features
+
+- Enlarge the color constants. ([#151](https://github.com/wongchito/RailMapGenerator/issues/151))
+
+## 3.9.34 (14 Oct 2021)
+
+### New Features
+
+- Add São Paulo color. ([#142](https://github.com/wongchito/RailMapGenerator/issues/142))
+- Out-of-system transfer in railmap canvas of Shmetro. ([#146](https://github.com/wongchito/RailMapGenerator/issues/146))
+
 ## 3.9.32 (7 Oct 2021)
 
 ### New Features
