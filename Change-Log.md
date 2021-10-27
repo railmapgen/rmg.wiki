@@ -2,7 +2,7 @@
 
 ### Resolved Issues
 
-- Fixed the font issues for MTR style. ([#143](https://github.com/wongchito/RailMapGenerator/issues/153))
+- Fixed the font issues for MTR style. ([#143](https://github.com/wongchito/RailMapGenerator/issues/143))
 
 ## 3.9.38 (25 Oct 2021)
 
