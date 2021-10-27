@@ -1,3 +1,9 @@
+## 3.9.40 (27 Oct 2021)
+
+### Resolved Issues
+
+- Fixed the font issues for MTR style. ([#143](https://github.com/wongchito/RailMapGenerator/issues/153))
+
 ## 3.9.38 (25 Oct 2021)
 
 ### New Features
