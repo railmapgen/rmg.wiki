@@ -55,7 +55,7 @@ Baku, a city in Azerbaijan.
 
     > The name `Baku` after `CityCode` is exactly what you entered in `2. City name`.
 
-    > For `country` field, see [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1).
+    > For the `country` field, see [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1).
 
     > The `az` in `name` field is exactly what you entered in `3. English name of the language and its language code`.
 
