@@ -30,11 +30,13 @@ Baku, a city in Azerbaijan.
     Baku = 'baku',
     ```
 
-3. English name of the language and its language code, if applicable:
+3. ISO language name and its `639-1` language code, if applicable:
 
     ```
     Azerbaijani = 'az',
     ```
+
+    > See [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
 4. Country code and city names in several languages:
 
@@ -51,9 +53,11 @@ Baku, a city in Azerbaijan.
     },
     ```
 
-    > The name `Baku` after `CityCode` is exactly what you entered in `1. City name`.
+    > The name `Baku` after `CityCode` is exactly what you entered in `2. City name`.
 
-    > The `az` in `name` is exactly what you entered in `3. English name of the language and its language code`.
+    > For `country` field, see [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1).
+
+    > The `az` in `name` field is exactly what you entered in `3. English name of the language and its language code`.
 
 5. Color and foreground color for each line:
 
