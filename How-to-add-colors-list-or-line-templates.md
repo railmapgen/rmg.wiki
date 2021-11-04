@@ -4,14 +4,14 @@ Update the project with colors lists and line templates used in rail transit of 
 
 1. Data source where you get these colors.
 2. City name in English.
-3. Line names at least in English, Chinese Simplified, Chinese Traditional and its own language (if applicable).
+3. Line names in English, and their own language (if applicable).
 4. Corresponding rgb line colors in HEX format.
 5. Corresponding rgb foreground colors in HEX format.
-6. The [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1) the city located in.
-7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is offically spelled in a language other than English, Chinese Simplified and Chinese Traditional.
+6. The [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1) the city is located in.
+7. The [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and its language name in English if the city name is officially spelled in a language other than English.
 8. The country icon in svg format from [OpenMoji](https://openmoji.org/). (Optional if there are already other cities from this country in this project.)
 
-### Example
+### Step by step procedure
 
 Baku, a city in Azerbaijan.
 
@@ -19,7 +19,7 @@ Baku, a city in Azerbaijan.
 
     ```
     Wikipedia https://en.wikipedia.org/wiki/Baku_Metro
-    Offical website http://www.metro.gov.az/en/
+    Official website http://www.metro.gov.az/en/
     ```
 
     > As precise as it could be. 😄
@@ -75,7 +75,7 @@ Baku, a city in Azerbaijan.
     },
     ```
 
-    > Add `fg: MonoColour.black,` if the foreground color needs to be black and delete this line if it should be white.
+    > Add `fg: MonoColour.black,` if the foreground color needs to be black, and remove this line if it should be white.
 
     > The `az` in `name` is exactly what you entered in `3. English name of the language and its language code`.
 
@@ -88,6 +88,59 @@ Baku, a city in Azerbaijan.
     ```
     https://openmoji.org/data/color/svg/1F1E6-1F1FF.svg
     ```
+
+### Example
+
+Sankt Peterburg, a city in Russia.
+
+```
+1. Data source:
+Wikipedia: https://en.wikipedia.org/wiki/Delhi_Metro
+Official website: http://www.delhimetrorail.com/
+
+2. City name:
+SanktPeterburg = 'sanktpeterburg',
+
+3. ISO language name and its `639-1` language code, if applicable:
+Russian = 'ru',
+
+4. Country code and city names in several languages:
+{
+    id: CityCode.SanktPeterburg,
+    country: 'RU',
+    name: {
+        en: 'Sankt-Peterburg',
+        ru: 'Санкт-Петербург',
+        'zh-Hans': '圣彼得堡',
+        'zh-Hant': '聖彼得堡',
+    },
+},
+
+5. Color and foreground color for each line:
+{
+    id: 'spg1',
+    name: {
+        en: 'Line 1',
+        ru: 'Линия 1 ',
+        'zh-Hans': '1号线',
+        'zh-Hant': '1號線',
+    },
+    colour: '#D51D2E',
+},
+{
+    id: 'spg2',
+    name: {
+        en: 'Line 2',
+        ru: 'Линия 2 ',
+        'zh-Hans': '2号线',
+        'zh-Hant': '2號線',
+    },
+    colour: '#177ECE',
+},
+
+6. The country icon
+https://openmoji.org/data/color/svg/1F1EE-1F1F3.svg
+```
 
 ## Lines
 
