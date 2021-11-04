@@ -95,8 +95,8 @@ Sankt Peterburg, a city in Russia.
 
 ```
 1. Data source:
-Wikipedia: https://en.wikipedia.org/wiki/Delhi_Metro
-Official website: http://www.delhimetrorail.com/
+Wikipedia: http://en.wikipedia.org/wiki/Saint_Petersburg_Metro
+Official website: http://www.metro.spb.ru/
 
 2. City name:
 SanktPeterburg = 'sanktpeterburg',
