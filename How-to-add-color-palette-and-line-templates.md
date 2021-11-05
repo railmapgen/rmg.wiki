@@ -183,7 +183,9 @@ Adding line templates can't be any easier.
     ```
 
     > `shmetro` is the abbreviation of the metro. (Shanghai Metro for this case.)
+
     > `sh1` after `filename` is the file name of the previously uploaded text file. (We recommend an abbreviation of the city and its line number.)
-    > Line name for different languages.
+
+    > Line name in different languages.
 
 8. Open an issue with text in step 7 and line text files uploaded in the body.
