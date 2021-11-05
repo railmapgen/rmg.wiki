@@ -1,6 +1,8 @@
 Update the project with colors lists and line templates used in rail transit of other cities TODAY !!! 🎉
 
-## Colors
+A successful merge will bring your name and avatar to the `info` panel and project `readme`!
+
+## Color palette
 
 1. Data source where you get these colors.
 2. City name in English.
@@ -142,6 +144,46 @@ Russian = 'ru',
 https://openmoji.org/data/color/svg/1F1EE-1F1F3.svg
 ```
 
-## Lines
+## Line templates
 
-WORKING IN PROGRESS
+Adding line templates can't be any easier.
+
+1. Work on your line on the webpage.
+
+2. Save it from `FILE` -> `Save As JSON`.
+
+3. Open it in any text editor you like.
+
+4. Add `const params = ` in the beginning.
+
+5. Append 
+    ```
+    ;
+    
+    export default params;
+    ```
+    to the end.
+
+6. Save it and upload it in the issue comments.
+
+7. Prepare the name of the line.
+
+    ```
+    shmetro: [
+        {
+            filename: 'sh1',
+            name: {
+                en: 'Line 1',
+                'zh-Hans': '1号线',
+                'zh-Hant': '1號線',
+            },
+        },
+        ...
+    ],
+    ```
+
+    > `shmetro` is the abbreviation of the metro. (Shanghai Metro for this case.)
+    > `sh1` after `filename` is the file name of the previously uploaded text file. (We recommend an abbreviation of the city and its line number.)
+    > Line name for different languages.
+
+8. Open an issue with text in step 7 and line text files uploaded in the body.
