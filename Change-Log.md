@@ -1,3 +1,42 @@
+## 3.10.3 (9 Nov 2021)
+
+### New Features
+
+- New update of Beijing Subway. ([#144](https://github.com/wongchito/RailMapGenerator/issues/144))
+
+## 3.10.2 (7 Nov 2021)
+
+### Resolved Issues
+
+- Reduce vulnerabilities. ([#172](https://github.com/wongchito/RailMapGenerator/issues/172))
+
+### New Features
+
+- Panel style for gzmtr. ([#159](https://github.com/wongchito/RailMapGenerator/issues/159))
+
+## 3.9.43 (5 Nov 2021)
+
+### New Features
+
+- Refactor SVG component structure with SvgRouter and SvgWrapper. ([#158](https://github.com/wongchito/RailMapGenerator/issues/158))
+
+## 3.9.43 (5 Nov 2021)
+
+### New Features
+
+- Missing Chinese Translate for 'Non-through'. ([#165](https://github.com/wongchito/RailMapGenerator/issues/165))
+- Missing translation in info panel. ([#166](https://github.com/wongchito/RailMapGenerator/issues/166))
+
+## 3.9.42 (4 Nov 2021)
+
+### New Features
+
+- Adding styles for Sankt-Peterburg and Delhi. ([#164](https://github.com/wongchito/RailMapGenerator/issues/164))
+
+### Resolved Issues
+
+- Fix typo in comments.
+
 ## 3.9.40 (27 Oct 2021)
 
 ### Resolved Issues
