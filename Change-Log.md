@@ -14,7 +14,7 @@
 
 - Panel style for gzmtr. ([#159](https://github.com/wongchito/RailMapGenerator/issues/159))
 
-## 3.9.43 (5 Nov 2021)
+## 3.9.44 (7 Nov 2021)
 
 ### New Features
 
