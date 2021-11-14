@@ -178,6 +178,14 @@ Adding line templates can't be any easier.
                 'zh-Hant': '1號線',
             },
         },
+        {
+            filename: 'sh2',
+            name: {
+                en: 'Line 2',
+                'zh-Hans': '2号线',
+                'zh-Hant': '2號線',
+            },
+        },
         ...
     ],
     ```
