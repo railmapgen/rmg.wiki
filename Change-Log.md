@@ -1,3 +1,28 @@
+## 3.10.6 (18 Nov 2021)
+
+### New Features
+
+- Download all stations and directions in batch. ([#125](https://github.com/wongchito/RailMapGenerator/issues/125))
+
+## 3.10.5 (17 Nov 2021)
+
+### Resolved Issues
+
+- Fix font issue while exporting in MTR style. ([#179](https://github.com/wongchito/RailMapGenerator/issues/179))
+
+## 3.10.4 (15 Nov 2021)
+
+### New Features
+
+- Update Shanghai Metro style image in Readme. ([#175](https://github.com/wongchito/RailMapGenerator/issues/175))
+- Express and direct services in indoor canvas of Shanghai Metro. ([#145](https://github.com/wongchito/RailMapGenerator/issues/145))
+- Adding templates of Shenzhen Metro line 1,3,4. ([#177](https://github.com/wongchito/RailMapGenerator/issues/177))
+- Adding color palettes of Santiago, Cairo, and Klang Valley. ([#176](https://github.com/wongchito/RailMapGenerator/issues/176))
+
+### Resolved Issues
+
+- Missing canvas if open a save from another style. ([#178](https://github.com/wongchito/RailMapGenerator/issues/178))
+
 ## 3.10.3 (9 Nov 2021)
 
 ### New Features
