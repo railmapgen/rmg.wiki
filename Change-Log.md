@@ -1,3 +1,9 @@
+## 3.10.7 (20 Nov 2021)
+
+### New Features
+
+- 能否将使用浦江线颜色的线路的已经过部分改为白色. ([#161](https://github.com/wongchito/RailMapGenerator/issues/161))
+
 ## 3.10.6 (18 Nov 2021)
 
 ### New Features
