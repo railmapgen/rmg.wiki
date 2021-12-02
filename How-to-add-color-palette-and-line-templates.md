@@ -26,6 +26,8 @@ Baku, a city in Azerbaijan.
 
     > As precise as it could be. 😄
 
+    > Feel free to leave the Wikipedia link blank if you find any difficulties in visiting this website.
+
 2. City name:
 
     ```
