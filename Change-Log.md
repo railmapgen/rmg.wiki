@@ -1,3 +1,57 @@
+## 3.10.18 (3 Dec 2021)
+
+### New Features
+
+- Add Harbin Metro to the color palette. ([#193](https://github.com/wongchito/RailMapGenerator/issues/193))
+
+## 3.10.15 (2 Dec 2021)
+
+### New Features
+
+- Add Wuxi Metro to the color palette. ([#194](https://github.com/wongchito/RailMapGenerator/issues/194))
+
+## 3.10.13 (30 Nov 2021)
+
+### New Features
+
+- Various updates. ([#189](https://github.com/wongchito/RailMapGenerator/issues/189))
+
+## 3.10.12 (28 Nov 2021)
+
+### New Features
+
+- Download all stations and directions in batch. ([#191](https://github.com/wongchito/RailMapGenerator/issues/191))
+- Use self hosted GenYoMin as MTR default fonts. ([#189](https://github.com/wongchito/RailMapGenerator/issues/189))
+
+## 3.10.11 (25 Nov 2021)
+
+### Resolved Issues
+
+- Rolled back as performance issue. ([#189](https://github.com/wongchito/RailMapGenerator/issues/189))
+
+## 3.10.10 (24 Nov 2021)
+
+### New Features
+
+- Refactor some SVG components for GZMTR style. ([#158](https://github.com/wongchito/RailMapGenerator/issues/158))
+- Use data URL of Noto Serif fonts in MTR style. ([#189](https://github.com/wongchito/RailMapGenerator/issues/189))
+
+### Resolved Issues
+
+- Wrong Translation of Shanghai Metro Line 9 Template. ([#184](https://github.com/wongchito/RailMapGenerator/issues/184))
+
+## 3.10.9 (23 Nov 2021)
+
+### New Features
+
+- Refactor some SVG components for GZMTR style. ([#158](https://github.com/wongchito/RailMapGenerator/issues/158))
+
+## 3.10.8 (23 Nov 2021)
+
+### Resolved Issues
+
+- Revert #160. ([#182](https://github.com/wongchito/RailMapGenerator/issues/182))
+
 ## 3.10.7 (20 Nov 2021)
 
 ### New Features
