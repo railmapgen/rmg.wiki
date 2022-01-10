@@ -224,7 +224,7 @@ Adding line templates can't be any easier.
 
 Use this Python script to change JSON saves to TS files. Only bare Python 3.6+ installation is required.
 
-Put and run this file in the folder with other JSON saves.
+Put and run this file in the folder with other JSON saves. Format them with `Prettier` in the VSCode if possible.
 
 ```python
 import json
