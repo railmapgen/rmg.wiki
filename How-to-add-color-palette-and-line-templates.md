@@ -1,5 +1,7 @@
 We'd like to have cities around the world to be included in the *RailMapGenerator*, but it's time and energy that constrain us. That's why you are here, an enthusiastic and determined contributor who is willing to support the *RailMapGenerator* with **googling**, **wikipediaing**, and **replacing**.
 
+> We do realize that some contributors may find it difficult to visit some websites above, feel free to use other sources if is trustworthy.
+
 This will be as simple as possible for contributors without a programming background. And when your contribution is acknowledged by the community, your name and avatar will be displayed on the `info` panel and the project's `readme`. 🎉
 
 ## Color palette
@@ -217,3 +219,27 @@ Adding line templates can't be any easier.
     > Line names in English, and their own language (mandatory if applicable), and any more if you like (optional).
 
 6. Open an issue with text in steps 4 and 5 and a compressed file with JSON lines.
+
+### Additional scripts for core contributors
+
+Use this script to change JSON saves to TS files.
+
+```python
+import json
+import os
+
+filenames = next(os.walk('.'), (None, None, []))[2]
+filenames = [filename.split('.')[0] for filename in filenames if filename.endswith('.json')]
+
+for filename in filenames:
+    with open(f'{filename}.json', encoding='utf-8') as f_in:
+        data = json.load(f_in)
+        data = json.dumps(data, indent=4, ensure_ascii=False).split('\n')
+        data[0] = f'const params = {data[0]}'
+        data[-1] = f'{data[-1]};'
+        data.extend(['', 'export default params;'])
+
+    with open(f'{filename}.ts', 'w', encoding='utf-8') as f_out:
+        f_out.writelines('{}\n'.format(line) for line in data)
+
+```
