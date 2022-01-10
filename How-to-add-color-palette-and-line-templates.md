@@ -222,7 +222,7 @@ Adding line templates can't be any easier.
 
 ### Additional scripts for core contributors
 
-Use this script to change JSON saves to TS files.
+Use this Python script to change JSON saves to TS files. Only bare Python installation is required.
 
 ```python
 import json
