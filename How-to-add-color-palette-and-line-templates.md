@@ -40,6 +40,8 @@ Baku, a city in Azerbaijan.
     Azerbaijani = 'az',
     ```
 
+    > `Azerbaijani` is its language name and `az` is its 639-1 language code.
+
     > See [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
 4. Country code and city names in several languages:
@@ -57,7 +59,7 @@ Baku, a city in Azerbaijan.
     },
     ```
 
-    > The name `Baku` after `CityCode` is exactly what you entered in `2. City name`.
+    > The name `Baku` after `CityCode` is exactly what you texted in `2. City name`.
 
     > For the `country` field, see [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1).
 
@@ -154,36 +156,52 @@ Adding line templates can't be any easier.
 
 2. Save it from `FILE` -> `Save As JSON`.
 
-3. Open it in any text editor you like.
+3. Packages them to a compressed file and upload it in the issue comments.
 
-4. Add `const params = ` in the beginning.
+4. Prepare the name of the metro.
 
-5. Append 
+   ```
+    saopaulometro = 'saopaulometro',
+   ```
+
+    > `saopaulometro` is the abbreviation of the metro. (São Paulo Metro for this case.)
+
+   ```
+    {
+        id: CompanyCode.saopaulometro,
+        name: {
+            en: 'São Paulo Metro',
+            pt: 'Metrô de São Paulo',
+            'zh-Hans': '圣保罗地铁',
+            'zh-Hant': '聖保羅地鐵',
+        },
+    },
+   ```
+
+    > `saopaulometro` after the `CompanyCode` is exactly what you texted above.
+
+    > Line names in English, and their own language (mandatory if applicable), and any more if you like (optional).
+
+    > `pt` is Portuguese's 639-1 language code, see [ISO 639-1 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for more details.
+
+5. Prepare the name of the lines.
+
     ```
-    ;
-    
-    export default params;
-    ```
-    to the end.
-
-6. Save it and upload it in the issue comments.
-
-7. Prepare the name of the line.
-
-    ```
-    shmetro: [
+    saopaulometro: [
         {
-            filename: 'sh1',
+            filename: 'sp1',
             name: {
                 en: 'Line 1',
+                pt: 'Linha 1',
                 'zh-Hans': '1号线',
                 'zh-Hant': '1號線',
             },
         },
         {
-            filename: 'sh2',
+            filename: 'sp2',
             name: {
                 en: 'Line 2',
+                pt: 'Linha 2',
                 'zh-Hans': '2号线',
                 'zh-Hant': '2號線',
             },
@@ -192,10 +210,10 @@ Adding line templates can't be any easier.
     ],
     ```
 
-    > `shmetro` is the abbreviation of the metro. (Shanghai Metro for this case.)
+    > `saopaulometro` is the abbreviation of the metro. (São Paulo Metro for this case.)
 
-    > `sh1` after `filename` is the file name of the previously uploaded text file. (We recommend an abbreviation of the city and its line number.)
+    > `sp1` after `filename` is the file name of the previously uploaded JSON file. (We recommend an abbreviation of the city and its line number.)
 
-    > Line name in different languages.
+    > Line names in English, and their own language (mandatory if applicable), and any more if you like (optional).
 
-8. Open an issue with text in step 7 and line text files uploaded in the body.
+6. Open an issue with text in steps 4 and 5 and a compressed file with JSON lines.
