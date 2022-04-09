@@ -1,4 +1,13 @@
-# Build and Release on UAT and PRD
+# Build and Release on UAT and PRD (V5 Specific)
+
+1. Push something to master.
+2. Build the project by manually triggering the `build 2` job in the Github actions. You can specify the environment for auto deploying after build completed. This is NOT recommended if you're making huge changes!
+3. If you don't specify the environment for auto deploying, find the latest version at https://github.com/uat-railmapgen/rmg-repositories, or in the action log.
+4. Deploy the build artefacts to UAT or PRD environment at the `release` workflow in https://github.com/uat-railmapgen/rmg-repositories/actions/workflows/release.yml. 
+<img width="352" alt="image" src="https://user-images.githubusercontent.com/9390786/162559777-54145bbc-850b-47dd-9b96-33665012b67f.png">
+
+
+# Build and Release on UAT and PRD (V3 Specific)
 
 1. Push something to master.
 2. Build the project by manually triggering the `build 2` job in the Github actions.
