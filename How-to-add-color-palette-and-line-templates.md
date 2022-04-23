@@ -1,8 +1,8 @@
-We'd like to have cities around the world to be included in the *RailMapGenerator*, but it's time and energy that constrain us. That's why you are here, an enthusiastic and determined contributor who is willing to support the *RailMapGenerator* with **googling**, **wikipediaing**, and **replacing**.
+We'd like to have cities around the world be included in the *RailMapGenerator*, but it's time and energy that constrain us. That's why you are here, an enthusiastic and determined contributor who is willing to support the *RailMapGenerator* with **googling**, **wikipediaing**, and **replacing**.
 
-> We do realize that some contributors may find it difficult to visit some websites above, feel free to use other sources if it is trustworthy.
+> We do realize that some contributors may find it difficult to visit the websites mentioned above, feel free to use other sources if it is trustworthy.
 
-This will be as simple as possible for contributors without a programming background. And when your contribution is acknowledged by the community, your name and avatar will be displayed on the `info` panel and the project's `readme`. 🎉
+This will be as simple as possible for contributors without a programming background. And when your contribution is acknowledged by the community, your name and avatar will be displayed on the `help` dialog and the project's `readme`. 🎉
 
 ## Color palette
 
