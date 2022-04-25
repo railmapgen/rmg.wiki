@@ -14,7 +14,7 @@ Adding line templates can't be any easier.
 
 1. Work on your line on the webpage.
 
-2. Save it from `FILE` -> `Save As JSON`.
+2. Save it from `Downloads` -> `Configuration file`.
 
 3. Packages them to a compressed file and upload it in the issue comments.
 
