@@ -6,8 +6,12 @@ This will be as simple as possible for contributors without a programming backgr
 
 ## Color palette
 
-Check the [instruction](https://github.com/railmapgen/rmg-palette/wiki/How-to-add-and-submit-your-color-palette) and open an issue there if you are interested in contributing the metro line color.
+Open [RMG Palette](https://railmapgen.github.io/rmg-palette) and follow the procedures on the website.
+
+For more information, check the [instruction](https://github.com/railmapgen/rmg-palette/wiki/How-to-add-and-submit-your-color-palette)
 
 ## Line templates
 
-Check the [instruction](https://github.com/railmapgen/rmg-templates/wiki/How-to-add-line-templates) and open an issue there if you are interested in contributing the line templates.
+Open [RMG Palette](https://railmapgen.github.io/rmg-templates) and follow the procedures on the website.
+
+For more information, check the [instruction](https://github.com/railmapgen/rmg-templates/wiki/How-to-add-line-templates)
