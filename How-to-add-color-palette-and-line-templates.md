@@ -8,10 +8,10 @@ This will be as simple as possible for contributors without a programming backgr
 
 Open [RMG Palette](https://railmapgen.github.io/rmg-palette) and follow the procedures on the website.
 
-For more information, check the [instruction](https://github.com/railmapgen/rmg-palette/wiki/How-to-add-and-submit-your-color-palette)
+For more information, check the [instruction](https://github.com/railmapgen/rmg-palette/wiki/How-to-add-and-submit-your-color-palette).
 
 ## Line templates
 
 Open [RMG Palette](https://railmapgen.github.io/rmg-templates) and follow the procedures on the website.
 
-For more information, check the [instruction](https://github.com/railmapgen/rmg-templates/wiki/How-to-add-line-templates)
+For more information, check the [instruction](https://github.com/railmapgen/rmg-templates/wiki/How-to-add-line-templates).
