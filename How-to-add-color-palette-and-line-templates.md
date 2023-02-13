@@ -12,6 +12,6 @@ For more information, check the [instruction](https://github.com/railmapgen/rmg-
 
 ## Line templates
 
-Open [RMG Palette](https://railmapgen.github.io/rmg-templates) and follow the procedures on the website.
+Open [RMG Templates](https://railmapgen.github.io/rmg-templates) and follow the procedures on the website.
 
 For more information, check the [instruction](https://github.com/railmapgen/rmg-templates/wiki/How-to-add-line-templates).
