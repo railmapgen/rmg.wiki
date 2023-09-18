@@ -16,15 +16,3 @@
 5. View the UAT at https://wongchito.github.io/uat-rail-map-generator.
 6. Release the project by manually triggering the `release` job(version: the latest version in step 3, Environment: PRD).
 7. View the released version at https://wongchito.github.io/RailMapGenerator.
-
-# Build Electron test package
-
-1. Set environment variable `$Env:PUBLIC_URL="./"`.
-2. Build the latest via `npm run build`.
-3. Build Electron package `npm run electron-package`.
-
-# Release Electron package in Github
-
-1. Commit something and tag it with `rmg-` like `git commit -m "sth" && git tag rmg-3.9.20 && git push && git push --tags`.
-2. Wait for the `Build Electron` job to complete.
-3. Check the Release page https://github.com/railmapgen/rmg/releases where the `github-actions` has drafted a version with all the packages for you.
