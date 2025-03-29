@@ -1,18 +1,7 @@
-# Build and Release on UAT and PRD (V5 Specific)
+# Build and Release on UAT and PRD
 
 1. Push something to master.
-2. Build the project by manually triggering the `build 2` job in the Github actions. You can specify the environment for auto deploying after build completed. This is NOT recommended if you're making huge changes!
-3. If you don't specify the environment for auto deploying, find the latest version at https://github.com/uat-railmapgen/rmg-repositories, or in the action log.
-4. Deploy the build artefacts to UAT or PRD environment at the `release` workflow in https://github.com/uat-railmapgen/rmg-repositories/actions/workflows/release.yml. 
-<img width="352" alt="image" src="https://user-images.githubusercontent.com/9390786/162559777-54145bbc-850b-47dd-9b96-33665012b67f.png">
-
-
-# Build and Release on UAT and PRD (V3 Specific)
-
-1. Push something to master.
-2. Build the project by manually triggering the `build 2` job in the Github actions.
-3. Find the latest version at https://github.com/wongchito/uat-rail-map-generator, or in the action log.
-4. Preview the project by manually triggering the `release` job(version: the latest version in step 3, Environment: UAT).
-5. View the UAT at https://wongchito.github.io/uat-rail-map-generator.
-6. Release the project by manually triggering the `release` job(version: the latest version in step 3, Environment: PRD).
-7. View the released version at https://wongchito.github.io/RailMapGenerator.
+2. Build the project by manually triggering the `Build and Release` job in the GitHub actions.
+3. __Auto deploy to__: `none` for only build and not deploy, `UAT` for testing at https://uat-railmapgen.github.io/, and `PRD` for production release.
+4. __Bump version__: Increase version for which level during build.
+![image](https://github.com/user-attachments/assets/6edf380c-3c13-46fe-ae17-6089ccf5e458)
